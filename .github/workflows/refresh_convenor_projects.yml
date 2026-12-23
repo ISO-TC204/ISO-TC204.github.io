@@ -1,0 +1,64 @@
+name: Refresh convenor project status
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Daily check; the script refreshes on the Saturday before the next plenary.
+    - cron: "0 14 * * *"
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.x"
+
+      - name: Refresh project status when due
+        id: refresh
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            python3 scripts/refresh_convenor_projects.py --force
+          else
+            python3 scripts/refresh_convenor_projects.py --if-due
+          fi
+          if [ -n "$(git status --porcelain -- docs/convenors/data/project-status.json)" ]; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Commit refreshed catalog
+        if: steps.refresh.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/convenors/data/project-status.json
+          git commit -m "Refresh convenor project status from ISO Open Data"
+          git push
+
+      - name: Install MkDocs
+        if: steps.refresh.outputs.changed == 'true'
+        run: |
+          pip install mkdocs-material
+          pip install mkdocs-git-revision-date-localized-plugin
+          pip install mkdocs-include-markdown-plugin
+          pip install mkdocs-multirepo-plugin
+          pip install mkdocs-redirects
+          pip install mkdocs-macros-plugin
+
+      - name: Deploy refreshed site
+        if: steps.refresh.outputs.changed == 'true'
+        run: |
+          rm -rf docs/registries/ritso/*
+          rm -rf temp_dir
+          mkdocs build --strict
+          mkdocs gh-deploy --force --verbose

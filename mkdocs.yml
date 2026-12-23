@@ -94,6 +94,9 @@ nav:
     - Common Security Gaps: cybersecurity/its-security-gaps.md
     - Glossary: cybersecurity/cybersecurity-glossary.md
   - Resources: resources.md
+  - Convenors:
+    - Overview: convenors/index.md
+    - Report builder: convenors/report-builder.md
 site_url: https://isotc204.org/
 extra:
   CNAME: isotc204.org
@@ -118,6 +121,7 @@ plugins:
   - redirects:
       redirect_maps:
         'metr.md': 'https://isotc204.org/iso24315/'
+        'ritsi.md': 'https://isotc204.org/iso5345/'
         'vocabulary.md': 'https://isotc204.org/iso14812/'
   - git-revision-date-localized:
       type: date

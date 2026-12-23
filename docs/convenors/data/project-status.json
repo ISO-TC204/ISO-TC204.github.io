@@ -1,0 +1,862 @@
+{
+  "_comment": "Generated catalog for the convenor report builder. Do not edit by hand; update projects.json and rerun scripts/refresh_convenor_projects.py.",
+  "generated": "2026-12-22",
+  "plenary": "69",
+  "source": "https://www.iso.org/open-data.html",
+  "dataset": "iso_deliverables_metadata",
+  "license": "ODC-By v1.0",
+  "attribution": "This work is based on the iso_deliverables_metadata dataset from ISO Open Data, licensed under ODC Attribution License (ODC-By) v1.0.",
+  "unmatched": [],
+  "projects": [
+    {
+      "wg": "JWG 1",
+      "project": "5087-3",
+      "limitDate": "",
+      "reference": "ISO/AWI TS 5087-3",
+      "title": "Information technology — City data model — Part 3: Service level concepts for transport",
+      "target": "TS ed2",
+      "stage": "20.00",
+      "isoId": 95631
+    },
+    {
+      "wg": "WG 1",
+      "project": "14812",
+      "limitDate": "",
+      "reference": "ISO/WD TS 14812",
+      "title": "Intelligent transport systems — Vocabulary",
+      "target": "TS ed3",
+      "stage": "20.60",
+      "isoId": 93047
+    },
+    {
+      "wg": "WG 1",
+      "project": "14813-5",
+      "limitDate": "",
+      "reference": "ISO/CD 14813-5",
+      "title": "Intelligent transport systems — Reference model architecture(s) for the ITS sector — Part 5: Requirements for architecture description in ITS standards",
+      "target": "IS ed3",
+      "stage": "30.99",
+      "isoId": 92782
+    },
+    {
+      "wg": "WG 1",
+      "project": "25321-1",
+      "limitDate": "",
+      "reference": "ISO/AWI TS 25321-1",
+      "title": "Intelligent transport systems — Ontologies — Part 1: Model management",
+      "target": "TS ed1",
+      "stage": "20.00",
+      "isoId": 92174
+    },
+    {
+      "wg": "WG 1",
+      "project": "25321-2",
+      "limitDate": "",
+      "reference": "ISO/NP TS 25321-2",
+      "title": "Intelligent transport systems — Ontologies — Part 2: Part 2: Vehicle-related data for ITS services",
+      "target": "TS ed1",
+      "stage": "10.20",
+      "isoId": 95666
+    },
+    {
+      "wg": "WG 3",
+      "project": "25296",
+      "limitDate": "",
+      "reference": "ISO/AWI TR 25296",
+      "title": "Intelligent transport systems — Geographic data — Study on functional road classification interoperability and semantics",
+      "target": "TR ed1",
+      "stage": "10.99",
+      "isoId": 95656
+    },
+    {
+      "wg": "WG 5",
+      "project": "12855/Amd 1",
+      "limitDate": "",
+      "reference": "ISO 12855:2025/DAmd 1",
+      "title": "Electronic fee collection — Information exchange between service provision and toll charging — Amendment 1",
+      "target": "Amd",
+      "stage": "40.60",
+      "isoId": 93287
+    },
+    {
+      "wg": "WG 5",
+      "project": "17573-1",
+      "limitDate": "",
+      "reference": "ISO/FDIS 17573-1",
+      "title": "Electronic fee collection — System architecture for vehicle-related tolling — Part 1: Reference model",
+      "target": "IS ed2",
+      "stage": "50.20",
+      "isoId": 91673
+    },
+    {
+      "wg": "WG 5",
+      "project": "19299",
+      "limitDate": "",
+      "reference": "ISO/DIS 19299",
+      "title": "Electronic fee collection — Security framework",
+      "target": "IS ed2",
+      "stage": "40.00",
+      "isoId": 94834
+    },
+    {
+      "wg": "WG 5",
+      "project": "25588",
+      "limitDate": "",
+      "reference": "ISO/TS 25588",
+      "title": "Electronic fee collection — Image-based systems —Test suite structure and test purposes",
+      "target": "TS ed1",
+      "stage": "60.00",
+      "isoId": 90829
+    },
+    {
+      "wg": "WG 5",
+      "project": "25609",
+      "limitDate": "",
+      "reference": "ISO/TR 25609",
+      "title": "Electronic fee collection — Support for road safety and traffic management",
+      "target": "TR ed1",
+      "stage": "60.00",
+      "isoId": 90873
+    },
+    {
+      "wg": "WG 5",
+      "project": "25610",
+      "limitDate": "",
+      "reference": "ISO/CD TR 25610",
+      "title": "Electronic fee collection — Study on concepts related to continuous schemes",
+      "target": "TR ed1",
+      "stage": "30.99",
+      "isoId": 90874
+    },
+    {
+      "wg": "WG 5",
+      "project": "37444",
+      "limitDate": "",
+      "reference": "ISO/CD 37444",
+      "title": "Electronic fee collection — Charging performance framework",
+      "target": "IS ed1",
+      "stage": "30.99",
+      "isoId": 92176
+    },
+    {
+      "wg": "WG 7",
+      "project": "15638-1",
+      "limitDate": "",
+      "reference": "ISO/PRF 15638-1",
+      "title": "Intelligent transport systems — Framework for collaborative Telematics Applications for Regulated commercial freight Vehicles (TARV) — Part 1: Framework and architecture",
+      "target": "IS ed2",
+      "stage": "50.00",
+      "isoId": 88215
+    },
+    {
+      "wg": "WG 7",
+      "project": "15638-27",
+      "limitDate": "",
+      "reference": "ISO/DIS 15638-27",
+      "title": "Intelligent transport systems — Framework for collaborative telematics applications for regulated commercial freight vehicles (TARV) — Part 27: Operation status monitoring for fleets using automated driving",
+      "target": "IS ed1",
+      "stage": "40.20",
+      "isoId": 90875
+    },
+    {
+      "wg": "WG 8",
+      "project": "21734-2",
+      "limitDate": "",
+      "reference": "ISO/DIS 21734-2",
+      "title": "Intelligent transport systems — Performance testing for connectivity and safety functions of automated driving buses in public transport — Part 2: Performance requirements and test procedure",
+      "target": "IS ed1",
+      "stage": "40.60",
+      "isoId": 89381
+    },
+    {
+      "wg": "WG 8",
+      "project": "22260-1",
+      "limitDate": "",
+      "reference": "ISO/CD TR 22260-1.2",
+      "title": "Intelligent transport systems — Emergency service for automated public transport systems — Part 1: General framework",
+      "target": "TR ed1",
+      "stage": "30.99",
+      "isoId": 88216
+    },
+    {
+      "wg": "WG 8",
+      "project": "22260-2",
+      "limitDate": "",
+      "reference": "ISO/WD 22260-2",
+      "title": "Intelligent transport systems — Emergency service for automated public transport systems — Part 2: Service Requirements",
+      "target": "IS ed2",
+      "stage": "20.60",
+      "isoId": 90833
+    },
+    {
+      "wg": "WG 8",
+      "project": "22951",
+      "limitDate": "",
+      "reference": "ISO/AWI 22951",
+      "title": "Data dictionary and message sets for preemption and prioritization signal systems for emergency and public transport vehicles (PRESTO)",
+      "target": "IS ed2",
+      "stage": "10.99",
+      "isoId": 93288
+    },
+    {
+      "wg": "WG 8",
+      "project": "24851",
+      "limitDate": "",
+      "reference": "ISO/CD 24851.4",
+      "title": "Intelligent transport systems — Public transport — EMV Contactless Transit Tokenisation",
+      "target": "IS ed1",
+      "stage": "30.00",
+      "isoId": 88218
+    },
+    {
+      "wg": "WG 8",
+      "project": "24852",
+      "limitDate": "",
+      "reference": "ISO/AWI TR 24852",
+      "title": "Intelligent transport systems – Public transport – Complementary concepts to ISO 24014-1:2021 for account-based ticketing",
+      "target": "TR ed1",
+      "stage": "20.00",
+      "isoId": 88219
+    },
+    {
+      "wg": "WG 8",
+      "project": "25611",
+      "limitDate": "",
+      "reference": "ISO/DTR 25611",
+      "title": "Role model for monitoring the charging status of electrified public transport vehicles",
+      "target": "TR ed1",
+      "stage": "50.00",
+      "isoId": 90876
+    },
+    {
+      "wg": "WG 8",
+      "project": "25613",
+      "limitDate": "",
+      "reference": "ISO/PWI TR 25613",
+      "title": "Intelligent transport systems – Automated emergency vehicle operation – Service framework and use cases",
+      "target": "TR ed1",
+      "stage": "00.99",
+      "isoId": 90878
+    },
+    {
+      "wg": "WG 8",
+      "project": "25837",
+      "limitDate": "",
+      "reference": "ISO/PWI TS 25837",
+      "title": "Intelligent Transport Systems - Monitoring of public transport vehicles — Functional requirements for integrated operations",
+      "target": "TS ed1",
+      "stage": "00.99",
+      "isoId": 91678
+    },
+    {
+      "wg": "WG 8",
+      "project": "25966",
+      "limitDate": "",
+      "reference": "ISO/PWI 25966",
+      "title": "Intelligent transport systems — Emergency services — Requirements for two-wheeled road ambulance",
+      "target": "IS ed1",
+      "stage": "00.99",
+      "isoId": 92178
+    },
+    {
+      "wg": "WG 8",
+      "project": "4398",
+      "limitDate": "",
+      "reference": "ISO/CD 4398",
+      "title": "Intelligent transport systems — Guided transportation service planning data exchange",
+      "target": "IS ed2",
+      "stage": "30.60",
+      "isoId": 92259
+    },
+    {
+      "wg": "WG 9",
+      "project": "10711",
+      "limitDate": "",
+      "reference": "ISO/DIS 10711",
+      "title": "Intelligent transport systems — Interface protocol and message set definition between traffic signal controllers and detectors",
+      "target": "IS ed2",
+      "stage": "40.20",
+      "isoId": 90879
+    },
+    {
+      "wg": "WG 9",
+      "project": "14827-3",
+      "limitDate": "",
+      "reference": "ISO/CD 14827-3",
+      "title": "Transport information and control systems — Data interfaces between centres for transport information and control systems — Part 3: Data interfaces between centres for intelligent transport sytems (ITS) using XML (Profile A)",
+      "target": "IS ed2",
+      "stage": "30.99",
+      "isoId": 94839
+    },
+    {
+      "wg": "WG 9",
+      "project": "14827-4",
+      "limitDate": "",
+      "reference": "ISO/CD 14827-4",
+      "title": "Intelligent transport systems – Data interfaces between centres — Part 4: Profile B (XML)",
+      "target": "IS ed2",
+      "stage": "30.20",
+      "isoId": 93292
+    },
+    {
+      "wg": "WG 9",
+      "project": "19468",
+      "limitDate": "",
+      "reference": "ISO/CD 19468",
+      "title": "Intelligent transport systems — Data interfaces between centres — Platform-independent model specification for data exchange protocols",
+      "target": "IS ed3",
+      "stage": "30.20",
+      "isoId": 93293
+    },
+    {
+      "wg": "WG 9",
+      "project": "26353",
+      "limitDate": "",
+      "reference": "ISO/PWI TS 26353",
+      "title": "Test methods for data interfaces between centres based on the application profile AP-DATEX",
+      "target": "TS ed1",
+      "stage": "00.99",
+      "isoId": 93295
+    },
+    {
+      "wg": "WG 10",
+      "project": "14823-1",
+      "limitDate": "",
+      "reference": "ISO/AWI 14823-1",
+      "title": "Intelligent transport systems — Graphic data dictionary — Part 1: Specification",
+      "target": "IS ed2",
+      "stage": "20.00",
+      "isoId": 94841
+    },
+    {
+      "wg": "WG 10",
+      "project": "14823-2",
+      "limitDate": "",
+      "reference": "ISO/AWI TR 14823-2",
+      "title": "Intelligent transport systems — Graphic data dictionary — Part 2: Examples",
+      "target": "TR ed2",
+      "stage": "20.00",
+      "isoId": 92189
+    },
+    {
+      "wg": "WG 10",
+      "project": "21219-13",
+      "limitDate": "",
+      "reference": "ISO/AWI TS 21219-13",
+      "title": "Intelligent transport systems — Traffic and travel information via transport protocol experts group, generation 2 (TPEG2) — Part 13: Public transport information service (TPEG2-PTS)",
+      "target": "TS ed2",
+      "stage": "20.00",
+      "isoId": 92191
+    },
+    {
+      "wg": "WG 10",
+      "project": "21219-27",
+      "limitDate": "",
+      "reference": "ISO/DTS 21219-27",
+      "title": "Intelligent transport systems — Traffic and travel information via transport protocol experts group, generation 2 (TPEG2) — Part 27: Driving restriction regulations (TPEG2-DRR)",
+      "target": "TS ed1",
+      "stage": "50.00",
+      "isoId": 85898
+    },
+    {
+      "wg": "WG 14",
+      "project": "11270",
+      "limitDate": "",
+      "reference": "ISO/AWI 11270",
+      "title": "Intelligent transport systems — Lane keeping assistance systems (LKAS) — Performance requirements and test procedures",
+      "target": "IS ed1",
+      "stage": "20.00",
+      "isoId": 92440
+    },
+    {
+      "wg": "WG 14",
+      "project": "12768-1",
+      "limitDate": "",
+      "reference": "ISO/FDIS 12768-1",
+      "title": "Intelligent transport systems — Automated valet driving systems (AVDS) — Part 1: Requirements, system framework, communication interfaces and test procedures",
+      "target": "IS ed1",
+      "stage": "50.20",
+      "isoId": 87046
+    },
+    {
+      "wg": "WG 14",
+      "project": "12768-2",
+      "limitDate": "",
+      "reference": "ISO/CD PAS 12768-2.2",
+      "title": "Intelligent transport systems — Automated Valet Driving Systems (AVDS) — Part 2: Part 2: System framework, security procedures and requirements",
+      "target": "PAS ed1",
+      "stage": "30.20",
+      "isoId": 87120
+    },
+    {
+      "wg": "WG 14",
+      "project": "15622",
+      "limitDate": "",
+      "reference": "ISO/PRF 15622",
+      "title": "Intelligent transport systems — Adaptive cruise control systems — Performance requirements and test procedures",
+      "target": "IS ed4",
+      "stage": "50.00",
+      "isoId": 89465
+    },
+    {
+      "wg": "WG 14",
+      "project": "15623",
+      "limitDate": "",
+      "reference": "ISO/AWI 15623",
+      "title": "Intelligent transport systems — Forward vehicle collision warning systems — Performance requirements and test procedures",
+      "target": "IS ed3",
+      "stage": "20.00",
+      "isoId": 95664
+    },
+    {
+      "wg": "WG 14",
+      "project": "17720",
+      "limitDate": "",
+      "reference": "ISO/TR 17720",
+      "title": "Intelligent transport systems — Operational design domain boundary and attribute awareness for an automated driving system",
+      "target": "TR ed1",
+      "stage": "60.00",
+      "isoId": 85045
+    },
+    {
+      "wg": "WG 14",
+      "project": "19484",
+      "limitDate": "",
+      "reference": "ISO/FDIS 19484",
+      "title": "Intelligent transport systems — Highly automated motorway chauffeur systems (HMCS)",
+      "target": "IS ed1",
+      "stage": "50.20",
+      "isoId": 85899
+    },
+    {
+      "wg": "WG 14",
+      "project": "19486",
+      "limitDate": "",
+      "reference": "ISO/WD 19486",
+      "title": "Intelligent transport systems ― Acceleration control for pedal error(ACPE) ― Performance requirements and test procedures",
+      "target": "IS ed1",
+      "stage": "20.60",
+      "isoId": 92582
+    },
+    {
+      "wg": "WG 14",
+      "project": "20035/Amd 1",
+      "limitDate": "",
+      "reference": "ISO 20035:2019/PRF Amd 1",
+      "title": "Intelligent transport systems — Cooperative adaptive cruise control systems (CACC) — Performance requirements and test procedures — Amendment 1",
+      "target": "Amd",
+      "stage": "50.00",
+      "isoId": 90881
+    },
+    {
+      "wg": "WG 14",
+      "project": "21202",
+      "limitDate": "",
+      "reference": "ISO/AWI 21202",
+      "title": "Intelligent transport systems — Partially automated lane change systems (PALS) — Functional / operational requirements and test procedures",
+      "target": "IS ed2",
+      "stage": "20.00",
+      "isoId": 93299
+    },
+    {
+      "wg": "WG 14",
+      "project": "21717",
+      "limitDate": "",
+      "reference": "ISO/DIS 21717",
+      "title": "Intelligent transport systems — Partially Automated In-Lane Driving Systems (PADS) — Performance requirements and test procedures",
+      "target": "IS ed2",
+      "stage": "40.60",
+      "isoId": 89467
+    },
+    {
+      "wg": "WG 14",
+      "project": "22078",
+      "limitDate": "",
+      "reference": "ISO/CD 22078",
+      "title": "Intelligent transport systems — Bicyclist detection and collision mitigation systems (BDCMS) — Performance requirements and test procedures",
+      "target": "IS ed2",
+      "stage": "30.60",
+      "isoId": 93298
+    },
+    {
+      "wg": "WG 14",
+      "project": "23792-3",
+      "limitDate": "",
+      "reference": "ISO/AWI TS 23792-3",
+      "title": "Intelligent transport systems — Motorway chauffeur systems (MCS) — Part 3: sport systems — Motorway chauffeur systems (MCS) — Part 3: Requirements and test procedures for mandatory lane change",
+      "target": "TS ed1",
+      "stage": "10.99",
+      "isoId": 92194
+    },
+    {
+      "wg": "WG 14",
+      "project": "23793-2",
+      "limitDate": "",
+      "reference": "ISO/CD TS 23793-2",
+      "title": "Intelligent transport systems — Minimal risk manoeuvre (MRM) for automated driving — Part 2: Road shoulder stop — Minimum requirements and test procedures",
+      "target": "TS ed2",
+      "stage": "30.60",
+      "isoId": 89575
+    },
+    {
+      "wg": "WG 14",
+      "project": "25972",
+      "limitDate": "",
+      "reference": "ISO/NP 25972",
+      "title": "Intelligent transport systems — Low-speed automated vehicle parking services (LSAPS) — System framework and requirements for automated and remote manoeuvring",
+      "target": "IS ed1",
+      "stage": "10.20",
+      "isoId": 92195
+    },
+    {
+      "wg": "WG 14",
+      "project": "26354",
+      "limitDate": "",
+      "reference": "ISO/AWI TR 26354",
+      "title": "Intelligent transport systems — Automated Driving Systems (ADS) in heterogeneous traffic environments — Overview, challenges and functionalities",
+      "target": "TR ed1",
+      "stage": "20.00",
+      "isoId": 93296
+    },
+    {
+      "wg": "WG 14",
+      "project": "26355",
+      "limitDate": "",
+      "reference": "ISO/AWI PAS 26355",
+      "title": "Intelligent transport systems — Automated Driving Systems (ADS) in heterogeneous traffic environments — Evaluation methodology for scenario-specific collision avoidance capability",
+      "target": "PAS ed1",
+      "stage": "20.00",
+      "isoId": 93297
+    },
+    {
+      "wg": "WG 14",
+      "project": "26361",
+      "limitDate": "",
+      "reference": "ISO/AWI PAS 26361",
+      "title": "Intelligent transport systems — Classification and performance requirements on human remote support functions for driving automation",
+      "target": "PAS ed1",
+      "stage": "20.00",
+      "isoId": 93898
+    },
+    {
+      "wg": "WG 14",
+      "project": "26684",
+      "limitDate": "",
+      "reference": "ISO/AWI 26684",
+      "title": "Intelligent transport systems (ITS) — Cooperative intersection signal information and violation warning systems (CIWS) — Performance requirements and test procedures",
+      "target": "IS ed2",
+      "stage": "20.00",
+      "isoId": 94849
+    },
+    {
+      "wg": "WG 14",
+      "project": "26896",
+      "limitDate": "",
+      "reference": "ISO/NP 26896",
+      "title": "Intelligent transport systems — Automated Vehicle Marshalling System (AVMS) — Safety requirements and operational conditions in protected areas",
+      "target": "IS ed1",
+      "stage": "10.20",
+      "isoId": 94848
+    },
+    {
+      "wg": "WG 16",
+      "project": "15628",
+      "limitDate": "",
+      "reference": "ISO/CD 15628",
+      "title": "Intelligent transport systems — Dedicated short range communication (DSRC) — DSRC application layer",
+      "target": "IS ed3",
+      "stage": "30.99",
+      "isoId": 92197
+    },
+    {
+      "wg": "WG 16",
+      "project": "23708-4",
+      "limitDate": "",
+      "reference": "ISO/PWI TS 23708-4",
+      "title": "Intelligent transport systems – Station unit requirements — Part 4: Personal ITS stations",
+      "target": "TS ed1",
+      "stage": "00.99",
+      "isoId": 93302
+    },
+    {
+      "wg": "WG 17",
+      "project": "17438-1",
+      "limitDate": "",
+      "reference": "ISO/DIS 17438-1",
+      "title": "Intelligent transport systems — Indoor navigation for personal and vehicle ITS station — Part 1: General information and use case definition",
+      "target": "IS ed2",
+      "stage": "40.99",
+      "isoId": 90885
+    },
+    {
+      "wg": "WG 17",
+      "project": "17438-4",
+      "limitDate": "",
+      "reference": "ISO/DIS 17438-4",
+      "title": "Intelligent transport systems — Indoor navigation for personal and vehicle ITS station — Part 4: Requirements and specifications for interface between personal/vehicle and central ITS stations",
+      "target": "IS ed2",
+      "stage": "40.60",
+      "isoId": 90886
+    },
+    {
+      "wg": "WG 17",
+      "project": "17438-6",
+      "limitDate": "",
+      "reference": "ISO/CD 17438-6",
+      "title": "Intelligent transport system (ITS) — Indoor navigation for personal and vehicle ITS station — Part 6: Registration of indoor maps and indoor positioning references",
+      "target": "IS ed2",
+      "stage": "30.60",
+      "isoId": 93066
+    },
+    {
+      "wg": "WG 17",
+      "project": "17438-7",
+      "limitDate": "",
+      "reference": "ISO/NP 17438-7",
+      "title": "Intelligent transport system (ITS) — Indoor navigation for personal and vehicle ITS station — — Part 7: Part 7: Message dictionary for central ITS station (C-ITS-S) based guidance",
+      "target": "IS ed1",
+      "stage": "10.60",
+      "isoId": 93305
+    },
+    {
+      "wg": "WG 17",
+      "project": "17739-2",
+      "limitDate": "",
+      "reference": "ISO/DIS 17739-2",
+      "title": "Intelligent transport systems — Roadside infrastructure supported location-based services for connected automated mobility — Part 2: Data structure and message set definition",
+      "target": "IS ed1",
+      "stage": "40.20",
+      "isoId": 85904
+    },
+    {
+      "wg": "WG 17",
+      "project": "17739-3",
+      "limitDate": "",
+      "reference": "ISO/CD 17739-3",
+      "title": "Intelligent transport systems — Roadside infrastructure supported locationbased services for connected automated mobility via nomadic and mobile devices — Part 3: No turn on red (NTOR) at junctions with traffic signals",
+      "target": "IS ed1",
+      "stage": "30.60",
+      "isoId": 87221
+    },
+    {
+      "wg": "WG 17",
+      "project": "17739-4",
+      "limitDate": "",
+      "reference": "ISO/WD 17739-4",
+      "title": "Intelligent transport systems — Roadside infrastructure supported location- based services on nomadic devices for connected automated mobility — Part 4: Unprotected turn at T-junctions",
+      "target": "IS ed2",
+      "stage": "20.60",
+      "isoId": 91572
+    },
+    {
+      "wg": "WG 17",
+      "project": "17739-5",
+      "limitDate": "",
+      "reference": "ISO/CD 17739-5",
+      "title": "Intelligent transport systems — Roadside infrastructure supported location- based services on nomadic devices for connected automated mobility — Part 5: Advisory right of way (ROW) at roundabouts",
+      "target": "IS ed1",
+      "stage": "30.99",
+      "isoId": 88227
+    },
+    {
+      "wg": "WG 17",
+      "project": "17739-6",
+      "limitDate": "",
+      "reference": "ISO/DIS 17739-6",
+      "title": "Intelligent transport systems — Roadside infrastructure supported location- based services on nomadic devices for connected automated mobility — Part 6: Unprotected turn at junctions with traffic signals",
+      "target": "IS ed1",
+      "stage": "40.20",
+      "isoId": 88225
+    },
+    {
+      "wg": "WG 17",
+      "project": "17739-7",
+      "limitDate": "",
+      "reference": "ISO/NP 17739-7.2",
+      "title": "ITS — Roadside infrastructure supported location-based services on nomadic devices for connected automated mobility — Part 7: Part 7: Poor visibility advisory at boundaries",
+      "target": "IS ed1",
+      "stage": "10.20",
+      "isoId": 90882
+    },
+    {
+      "wg": "WG 17",
+      "project": "17739-8",
+      "limitDate": "",
+      "reference": "ISO/AWI 17739-8",
+      "title": "Intelligent transport systems (ITS) — Roadside infrastructure supported location-based services on nomadic devices for connected automated mobility — Part 8: Part 8: Incident prevention support in work zones",
+      "target": "IS ed1",
+      "stage": "10.99",
+      "isoId": 93303
+    },
+    {
+      "wg": "WG 17",
+      "project": "17748-4",
+      "limitDate": "",
+      "reference": "ISO/DIS 17748-4",
+      "title": "Intelligent transport systems — Energy-based green ITS services for smart city mobility applications via nomadic and mobile devices — Part 4: Service framework for sustainable urban public transport operation and management",
+      "target": "IS ed1",
+      "stage": "40.60",
+      "isoId": 88228
+    },
+    {
+      "wg": "WG 17",
+      "project": "23795-3",
+      "limitDate": "",
+      "reference": "ISO/CD 23795-3",
+      "title": "Intelligent transport systems — Extracting trip data via nomadic device for estimating CO2 emissions — Part 3: Carbon footprint determination for trading emission reductions in eco-routing platforms",
+      "target": "IS ed1",
+      "stage": "30.60",
+      "isoId": 90883
+    },
+    {
+      "wg": "WG 17",
+      "project": "23795-4",
+      "limitDate": "",
+      "reference": "ISO/NP 23795-4",
+      "title": "Intelligent transport syste Extracting trip data using nomadic and mobile devices for estimating CO2emissions — Part 4: Methodology for Estimating Greenhouse Gas Emissions in the Transport Sector",
+      "target": "IS ed3",
+      "stage": "10.20",
+      "isoId": 95774
+    },
+    {
+      "wg": "WG 17",
+      "project": "23795-4",
+      "limitDate": "",
+      "reference": "ISO/NP 23795-4",
+      "title": "Intelligent transport syste Extracting trip data using nomadic and mobile devices for estimating CO2emissions — Part 4: Methodology for Estimating Greenhouse Gas Emissions in the Transport Sector",
+      "target": "IS ed3",
+      "stage": "10.20",
+      "isoId": 95774
+    },
+    {
+      "wg": "WG 17",
+      "project": "25974-1",
+      "limitDate": "",
+      "reference": "ISO/CD 25974-1",
+      "title": "Intelligent transport systems — Electric vehicle(EV) battery safety monitoring and performance evaluation for nomadic & mobile devices — Part 1: Part 1 : General information and dataset requirements",
+      "target": "IS ed1",
+      "stage": "30.00",
+      "isoId": 92198
+    },
+    {
+      "wg": "WG 17",
+      "project": "26356-1",
+      "limitDate": "",
+      "reference": "ISO/PWI 26356-1",
+      "title": "Intelligent transport systems – Information exchange using nomadic devices for remote parking and retrieval services — Part 1: General requirements, framework and use cases",
+      "target": "IS ed1",
+      "stage": "00.99",
+      "isoId": 93307
+    },
+    {
+      "wg": "WG 17",
+      "project": "6029-3",
+      "limitDate": "",
+      "reference": "ISO/FDIS 6029-3",
+      "title": "Intelligent transport systems — Seamless positioning for multimodal transportation in ITS stations — Part 3: Data fusion dataset exchange interfaces on nomadic devices",
+      "target": "IS ed1",
+      "stage": "50.20",
+      "isoId": 87224
+    },
+    {
+      "wg": "WG 18",
+      "project": "19091",
+      "limitDate": "",
+      "reference": "ISO/CD TS 19091",
+      "title": "Intelligent transport systems — Cooperative ITS — Using V2I and I2V communications for applications related to signalized intersections",
+      "target": "TS ed3",
+      "stage": "30.99",
+      "isoId": 89897
+    },
+    {
+      "wg": "WG 18",
+      "project": "19321",
+      "limitDate": "",
+      "reference": "ISO/PRF 19321",
+      "title": "Intelligent transport systems — Cooperative ITS — Dictionary of in-vehicle information (IVI) data structures",
+      "target": "IS ed1",
+      "stage": "50.00",
+      "isoId": 92199
+    },
+    {
+      "wg": "WG 18",
+      "project": "24854-2",
+      "limitDate": "",
+      "reference": "ISO/AWI TS 24854-2",
+      "title": "Intelligent transport systems — Facilities layer services — Part 2: Communication profile handler",
+      "target": "TS ed1",
+      "stage": "20.00",
+      "isoId": 91033
+    },
+    {
+      "wg": "WG 18",
+      "project": "24854-3",
+      "limitDate": "",
+      "reference": "ISO/AWI TS 24854-3",
+      "title": "Intelligent transport systems — Facilities layer services — Part 3: Content subscription handler",
+      "target": "TS ed1",
+      "stage": "20.00",
+      "isoId": 91034
+    },
+    {
+      "wg": "WG 18",
+      "project": "24854-4",
+      "limitDate": "",
+      "reference": "ISO/AWI TS 24854-4",
+      "title": "Intelligent transport systems — Facilities layer services — Part 4: Facilities services handler",
+      "target": "TS ed1",
+      "stage": "20.00",
+      "isoId": 91035
+    },
+    {
+      "wg": "WG 19",
+      "project": "24315-4",
+      "limitDate": "",
+      "reference": "ISO/TS 24315-4",
+      "title": "Intelligent transport systems — Management of electronic traffic regulations (METR) — Part 4: System-level requirements (SysR)",
+      "target": "TS ed1",
+      "stage": "60.00",
+      "isoId": 89492
+    },
+    {
+      "wg": "WG 19",
+      "project": "25614-2",
+      "limitDate": "",
+      "reference": "ISO/NP TS 25614-2",
+      "title": "Intelligent transport systems--Orchestration of vehicles for fixed locations — Part 2: Part 2: Additional services",
+      "target": "TS ed1",
+      "stage": "10.60",
+      "isoId": 93308
+    },
+    {
+      "wg": "WG 19",
+      "project": "4448-2",
+      "limitDate": "",
+      "reference": "ISO/CD TR 4448-2",
+      "title": "Intelligent transport systems — Public-area mobile robots (PMR) — Part 2: Operational concepts (ConOps)",
+      "target": "TR ed1",
+      "stage": "30.60",
+      "isoId": 89482
+    },
+    {
+      "wg": "WG 19",
+      "project": "4448-3",
+      "limitDate": "",
+      "reference": "ISO/AWI TS 4448-3",
+      "title": "Intelligent transport systems — Public-area mobile robots (PMR) — Part 3: Journey meso-planning",
+      "target": "TS ed2",
+      "stage": "20.00",
+      "isoId": 93065
+    },
+    {
+      "wg": "WG 20",
+      "project": "22577",
+      "limitDate": "",
+      "reference": "ISO/CD TS 22577",
+      "title": "Intelligent transport systems (ITS) — In-vehicle passenger monitoring and care services using nomadic devices and deep learning",
+      "target": "TS ed1",
+      "stage": "30.99",
+      "isoId": 87220
+    }
+  ]
+}
