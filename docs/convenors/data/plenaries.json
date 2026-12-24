@@ -1,0 +1,26 @@
+{
+  "_comment": "Plenary number -> date and location. Numbers follow the convenor-tool default: (year - 1993) * 2 + 1 for the first half of the year, plus 1 for the second half. Add or correct entries here when a plenary venue is confirmed.",
+  "numbering": "default-formula",
+  "plenaries": {
+    "65": {
+      "date": "2025-05",
+      "location": "Amman, Jordan"
+    },
+    "66": {
+      "date": "2025-10-29",
+      "location": "Riverside, California, USA"
+    },
+    "67": {
+      "date": "2026-06-18",
+      "location": "Berlin, Germany"
+    },
+    "68": {
+      "date": "2026-10-29",
+      "location": "Sejong, Republic of Korea"
+    },
+    "69": {
+      "date": "2027-04-22",
+      "location": "San Antonio, TX, USA"
+    }
+  }
+}

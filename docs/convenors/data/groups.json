@@ -1,0 +1,144 @@
+{
+  "_comment": "TC 204 groups and convenors, taken from the ISO/TC 204 Structure tab at https://www.iso.org/committee/54706.html. Update this file when ISO structure or convenor appointments change.",
+  "source": "https://www.iso.org/committee/54706.html",
+  "groups": [
+    {
+      "id": "AG 2",
+      "reference": "ISO/TC 204/AG 2",
+      "title": "Identifiers",
+      "convenors": ["Mr Jasja Tijink"]
+    },
+    {
+      "id": "AG 3",
+      "reference": "ISO/TC 204/AG 3",
+      "title": "Operational improvement group (OIG)",
+      "convenors": ["Ken Vaughn"]
+    },
+    {
+      "id": "AG 4",
+      "reference": "ISO/TC 204/AG 4",
+      "title": "Program coordination",
+      "convenors": ["Mr Knut Evensen"]
+    },
+    {
+      "id": "AG 5",
+      "reference": "ISO/TC 204/AG 5",
+      "title": "Publication and marketing review",
+      "convenors": ["Mr Mike Onder"]
+    },
+    {
+      "id": "AG 6",
+      "reference": "ISO/TC 204/AG 6",
+      "title": "Cybersecurity",
+      "convenors": ["Mr Tom Lusco"]
+    },
+    {
+      "id": "AHG 3",
+      "reference": "ISO/TC 204/AHG 3",
+      "title": "Discovery services",
+      "convenors": ["Mr Tom Lusco"]
+    },
+    {
+      "id": "JAG 1",
+      "reference": "ISO/TC 204/JAG 1",
+      "title": "Joint Advisory Group",
+      "convenors": ["Dr Yasuhisa Hayakawa"]
+    },
+    {
+      "id": "JWG 1",
+      "reference": "ISO/TC 204/JWG 1",
+      "title": "Joint ISO/TC 204 - ISO/IEC JTC1 WG: City data model transportation planning",
+      "convenors": ["Dr Mark Fox", "Mr Tom Lusco"]
+    },
+    {
+      "id": "WG 1",
+      "reference": "ISO/TC 204/WG 1",
+      "title": "Architecture",
+      "convenors": ["Ken Vaughn"]
+    },
+    {
+      "id": "WG 3",
+      "reference": "ISO/TC 204/WG 3",
+      "title": "ITS geographic data",
+      "convenors": ["Dr Michinori Hatayama"]
+    },
+    {
+      "id": "WG 5",
+      "reference": "ISO/TC 204/WG 5",
+      "title": "Fee and toll collection",
+      "convenors": ["M Jesper ENGDAHL"]
+    },
+    {
+      "id": "WG 7",
+      "reference": "ISO/TC 204/WG 7",
+      "title": "General fleet management and commercial/freight",
+      "convenors": ["Mr Rish Malhotra"]
+    },
+    {
+      "id": "WG 8",
+      "reference": "ISO/TC 204/WG 8",
+      "title": "Public transport/emergency",
+      "convenors": ["Mr Santosh Mishra"]
+    },
+    {
+      "id": "WG 9",
+      "reference": "ISO/TC 204/WG 9",
+      "title": "Integrated transport information, management and control",
+      "convenors": ["Mr Andrew Mehaffey"]
+    },
+    {
+      "id": "WG 10",
+      "reference": "ISO/TC 204/WG 10",
+      "title": "Traveller information systems",
+      "convenors": ["M Loic BLAIVE"]
+    },
+    {
+      "id": "WG 14",
+      "reference": "ISO/TC 204/WG 14",
+      "title": "Driving automation and active safety systems",
+      "convenors": ["Dr Yasuhisa Hayakawa"]
+    },
+    {
+      "id": "WG 16",
+      "reference": "ISO/TC 204/WG 16",
+      "title": "Communications",
+      "convenors": ["Mr Mitch Tseng"]
+    },
+    {
+      "id": "WG 17",
+      "reference": "ISO/TC 204/WG 17",
+      "title": "Nomadic Devices in ITS Systems",
+      "convenors": ["Dr (Mr) Young-Jun MOON"]
+    },
+    {
+      "id": "WG 18",
+      "reference": "ISO/TC 204/WG 18",
+      "title": "Cooperative systems",
+      "convenors": []
+    },
+    {
+      "id": "WG 19",
+      "reference": "ISO/TC 204/WG 19",
+      "title": "Mobility integration",
+      "convenors": ["Mr Knut Evensen"]
+    },
+    {
+      "id": "WG 20",
+      "reference": "ISO/TC 204/WG 20",
+      "title": "Big Data and Artificial Intelligence supporting ITS",
+      "convenors": ["Mr Neil Frost"]
+    },
+    {
+      "id": "TC 22/JWG 2",
+      "reference": "ISO/TC 22/JWG 2",
+      "title": "Joint ISO/TC 22 - ISO/TC 204: Governance",
+      "convenors": []
+    },
+    {
+      "id": "TC 211/JWG 11",
+      "reference": "ISO/TC 211/JWG 11",
+      "title": "Joint ISO/TC 211 - ISO/TC 204 WG: GIS-ITS",
+      "convenors": []
+    }
+  ]
+}
