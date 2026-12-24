@@ -33,6 +33,8 @@ title: Convenor's report builder
 
 Exports match that pattern: **DOCX** = full report; **PPTX** = title slide → major-issues overview → resolution-request slides → major-item slides.
 
+Use **Save report file** to download a JSON text file of the interview answers, and **Load report file** to reopen that file later and continue editing. The JSON file is also the source a site maintainer script can read. Nothing is uploaded; keep the file locally.
+
 </div>
 
 <div id="convenors-meta"></div>

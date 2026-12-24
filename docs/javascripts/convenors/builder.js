@@ -8,6 +8,9 @@
     projectsUrl: "/convenors/data/project-status.json",
   };
 
+  const REPORT_SCHEMA = "tc204-convenor-report";
+  const REPORT_SCHEMA_VERSION = 1;
+
   const catalog = {
     groups: [],
     plenaries: {},
@@ -15,6 +18,8 @@
     loaded: false,
     error: "",
   };
+
+  let fileStatus = null;
 
   const state = {
     meta: defaultMeta(),
@@ -604,7 +609,29 @@
               renderAll();
             },
           }),
+          el("button", {
+            type: "button",
+            className: "md-button",
+            text: "Save report file",
+            onClick: saveReportFile,
+          }),
+          el("button", {
+            type: "button",
+            className: "md-button",
+            text: "Load report file",
+            onClick: pickReportFile,
+          }),
         ]),
+        el("p", {
+          className: "convenors-help",
+          text: "Save a JSON report file to continue editing later. The same file can be used by a site maintainer script.",
+        }),
+        fileStatus
+          ? el("p", {
+              className: fileStatus.kind === "warn" ? "convenors-warn" : "convenors-ok",
+              text: fileStatus.text,
+            })
+          : null,
         metaReady()
           ? el("p", {
               className: "convenors-ok",
@@ -883,9 +910,21 @@
         el("h3", { text: "4. Export" }),
         el("p", {
           className: "convenors-help",
-          text: "DOCX follows the convenor report template (resolutions → major items → other items → meetings → projects). PPTX follows the plenary pack pattern (title → major issues overview → resolution request slides → major-item slides).",
+          text: "Save a JSON report file to resume editing later. DOCX follows the convenor report template (resolutions → major items → other items → meetings → projects). PPTX follows the plenary pack pattern (title → major issues overview → resolution request slides → major-item slides).",
         }),
         el("div", { className: "convenors-export-actions" }, [
+          el("button", {
+            type: "button",
+            className: "md-button md-button--primary",
+            text: "Save report file",
+            onClick: saveReportFile,
+          }),
+          el("button", {
+            type: "button",
+            className: "md-button",
+            text: "Load report file",
+            onClick: pickReportFile,
+          }),
           (() => {
             const b = el("button", {
               type: "button",
@@ -924,6 +963,7 @@
                 applyPlenary(state.meta.plenaryNumber);
                 state.items = [];
                 state.editingId = null;
+                fileStatus = null;
                 try {
                   sessionStorage.removeItem("tc204_convenors_draft");
                 } catch (_) {}
@@ -932,12 +972,224 @@
             },
           }),
         ]),
+        el("input", {
+          id: "report_file_input",
+          className: "convenors-file-input",
+          type: "file",
+          accept: ".json,application/json",
+        }),
+        fileStatus
+          ? el("p", {
+              className: fileStatus.kind === "warn" ? "convenors-warn" : "convenors-ok",
+              text: fileStatus.text,
+            })
+          : null,
+        el("p", {
+          className: "convenors-help",
+          text: "The JSON report file stores the interview answers so editing can resume later. Nothing is uploaded; keep the file locally. DOCX and PPTX remain the meeting documents.",
+        }),
         el("p", {
           className: "convenors-ok",
-          text: "Draft stays in this browser session only; nothing is uploaded.",
+          text: "Draft stays in this browser session unless you save a report file; nothing is uploaded.",
         }),
       ])
     );
+    const input = document.getElementById("report_file_input");
+    if (input) {
+      input.addEventListener("change", () => {
+        const file = input.files && input.files[0];
+        input.value = "";
+        if (file) loadReportFile(file);
+      });
+    }
+  }
+
+  function reportFileName() {
+    const g = String(state.meta.group || state.meta.groupId || "group").replace(/\s+/g, "");
+    const d =
+      String(state.meta.plenaryDate || state.meta.reportDate || "draft").replace(/[^\d-]/g, "") ||
+      "draft";
+    return `${g}_Convenor_Report_${d}.json`;
+  }
+
+  function draftHasContent() {
+    const meetings = state.meta.upcomingMeetings || [];
+    const projects = state.meta.currentProjects || [];
+    return Boolean(
+      state.meta.groupId ||
+        state.meta.group ||
+        state.items.length ||
+        Number(state.meta.meetingsSince) > 0 ||
+        meetings.some((row) => row && (row.topic || row.date)) ||
+        projects.some((row) => row && (row.project || row.mtgs || row.notes))
+    );
+  }
+
+  function snapshotReport() {
+    if (document.getElementById("meta_group")) saveMetaFromForm();
+    return {
+      schema: REPORT_SCHEMA,
+      schemaVersion: REPORT_SCHEMA_VERSION,
+      savedAt: new Date().toISOString(),
+      meta: JSON.parse(JSON.stringify(state.meta)),
+      items: JSON.parse(JSON.stringify(state.items)),
+    };
+  }
+
+  function downloadText(text, filename, type) {
+    const blob = new Blob([text], { type: type || "text/plain" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = filename;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  }
+
+  function catalogRowForProject(projectKey) {
+    const groupId = state.meta.groupId || state.meta.group;
+    return (catalog.projects || []).find((row) => {
+      if (groupId && row.wg !== groupId) return false;
+      return row.reference === projectKey || row.project === projectKey;
+    });
+  }
+
+  function refreshLoadedProjects() {
+    const groupId = state.meta.groupId || state.meta.group;
+    if (!groupId) return;
+    if (!state.meta.currentProjects || !state.meta.currentProjects.length) {
+      applyGroupProjects({ replace: true });
+      return;
+    }
+    state.meta.currentProjects = state.meta.currentProjects.map((row) => {
+      const cat = catalogRowForProject(row.project) || catalogRowForProject(row.catalogProject);
+      if (!cat) return row;
+      return {
+        ...row,
+        project: cat.reference || cat.project || row.project,
+        title: cat.title || row.title,
+        target: cat.target || row.target,
+        stage: cat.stage || row.stage,
+        limitDate: toDateInput(cat.limitDate) || row.limitDate || "",
+      };
+    });
+  }
+
+  function applyReportData(data, options) {
+    const opts = options || {};
+    if (data.meta) {
+      state.meta = { ...defaultMeta(), ...data.meta };
+      state.meta.currentProjects = normalizeProjects(state.meta.currentProjects);
+      state.meta.upcomingMeetings = normalizeUpcoming(state.meta.upcomingMeetings);
+      const meetings = parseInt(state.meta.meetingsSince, 10);
+      state.meta.meetingsSince =
+        Number.isFinite(meetings) && meetings >= 0 ? meetings : 0;
+      if (!state.meta.plenaryNumber) {
+        state.meta.plenaryNumber = defaultPlenaryNumber();
+      }
+      if (state.meta.groupId || state.meta.group) {
+        applyGroup(state.meta.groupId || state.meta.group);
+      }
+      applyPlenary(state.meta.plenaryNumber);
+    } else if (opts.replaceMissingMeta) {
+      state.meta = defaultMeta();
+      applyPlenary(state.meta.plenaryNumber);
+    }
+    if (Array.isArray(data.items)) {
+      state.items = data.items.map((item) => {
+        const next = { ...item };
+        if (next.type === "priority_notice") next.type = "major_item";
+        if (next.type === "status_only") next.type = "other_item";
+        if (!next.id) next.id = uid();
+        if (!next.heading) next.heading = next.summary || next.title || "Item";
+        next.heading = C.resolveHeading(next) || next.heading;
+        return next;
+      });
+    } else if (opts.replaceMissingItems) {
+      state.items = [];
+    }
+    if (opts.refreshCatalog) refreshLoadedProjects();
+    state.editingId = null;
+    renumber();
+  }
+
+  function parseReportFile(text) {
+    let data;
+    try {
+      data = JSON.parse(text);
+    } catch (_) {
+      throw new Error("The report file is not valid JSON.");
+    }
+    if (!data || typeof data !== "object" || Array.isArray(data)) {
+      throw new Error("The file is not a convenor report JSON object.");
+    }
+    if (data.schema && data.schema !== REPORT_SCHEMA) {
+      throw new Error("The file is not a TC 204 convenor report.");
+    }
+    if (!data.meta && !Array.isArray(data.items)) {
+      throw new Error("The file does not contain report identity or items.");
+    }
+    if (data.schemaVersion && Number(data.schemaVersion) > REPORT_SCHEMA_VERSION) {
+      throw new Error(
+        `This file uses schema version ${data.schemaVersion}, which is newer than this builder (${REPORT_SCHEMA_VERSION}).`
+      );
+    }
+    return data;
+  }
+
+  function pickReportFile() {
+    const input = document.getElementById("report_file_input");
+    if (input) input.click();
+  }
+
+  function saveReportFile() {
+    try {
+      const payload = snapshotReport();
+      persist();
+      const filename = reportFileName();
+      downloadText(JSON.stringify(payload, null, 2) + "\n", filename, "application/json");
+      fileStatus = {
+        kind: "ok",
+        text: `Saved ${filename}. Keep this file to resume editing later.`,
+      };
+    } catch (err) {
+      fileStatus = {
+        kind: "warn",
+        text: "The report file could not be saved.",
+      };
+    }
+    renderAll();
+  }
+
+  async function loadReportFile(file) {
+    try {
+      const data = parseReportFile(await file.text());
+      if (draftHasContent()) {
+        const ok = confirm(
+          "Replace the current in-browser draft with the contents of this report file?"
+        );
+        if (!ok) return;
+      }
+      applyReportData(data, {
+        refreshCatalog: true,
+        replaceMissingItems: true,
+        replaceMissingMeta: true,
+      });
+      persist();
+      fileStatus = {
+        kind: "ok",
+        text: `Loaded ${file.name}. You can continue editing, then save the report file again.`,
+      };
+      renderAll();
+    } catch (err) {
+      fileStatus = {
+        kind: "warn",
+        text: err && err.message ? err.message : "The report file could not be loaded.",
+      };
+      renderExport(document.getElementById("convenors-export"));
+    }
   }
 
   function persist() {
@@ -953,32 +1205,7 @@
     try {
       const raw = sessionStorage.getItem("tc204_convenors_draft");
       if (!raw) return;
-      const data = JSON.parse(raw);
-      if (data.meta) {
-        state.meta = { ...defaultMeta(), ...data.meta };
-        state.meta.currentProjects = normalizeProjects(state.meta.currentProjects);
-        state.meta.upcomingMeetings = normalizeUpcoming(state.meta.upcomingMeetings);
-        const meetings = parseInt(state.meta.meetingsSince, 10);
-        state.meta.meetingsSince =
-          Number.isFinite(meetings) && meetings >= 0 ? meetings : 0;
-        if (!state.meta.plenaryNumber) {
-          state.meta.plenaryNumber = defaultPlenaryNumber();
-        }
-        if (state.meta.groupId || state.meta.group) {
-          applyGroup(state.meta.groupId || state.meta.group);
-        }
-        applyPlenary(state.meta.plenaryNumber);
-      }
-      if (Array.isArray(data.items)) {
-        state.items = data.items.map((item) => {
-          if (item.type === "priority_notice") item.type = "major_item";
-          if (item.type === "status_only") item.type = "other_item";
-          if (!item.heading) item.heading = item.summary || item.title || "Item";
-          item.heading = C.resolveHeading(item) || item.heading;
-          return item;
-        });
-      }
-      renumber();
+      applyReportData(JSON.parse(raw));
     } catch (_) {}
   }
 

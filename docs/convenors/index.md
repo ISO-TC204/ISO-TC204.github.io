@@ -37,10 +37,11 @@ This section helps convenors prepare **dated convenor's reports (DOCX)** and **p
 - Build a convenor's report through a short interview that fills standard resolution templates.
 - Keep **formal resolution text short**, with full scope, justification, and other decision detail recorded in the dated report (so plenary resolutions can reference the report instead of repeating long text).
 - Export a **DOCX** (complete report) and a **PPTX** (only proposed resolutions and priority awareness items).
+- Save a **JSON report file** and load it later so editing can resume without starting from scratch.
 
 ## Tools
 
-- [Convenor's report builder](report-builder.md) — interview → DOCX + PPTX
+- [Convenor's report builder](report-builder.md) — interview → JSON report file, DOCX + PPTX
 
 ## Related guidance
 
