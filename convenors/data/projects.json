@@ -1,0 +1,501 @@
+{
+  "_comment": "Maintained TC 204 project assignments for convenor reports. Each row needs the working group and project number. Limit dates are stored here because ISO Open Data does not publish them; fill or correct them from ISO Projects when known. Title, current reference, target deliverable, and stage are refreshed from ISO Open Data by scripts/refresh_convenor_projects.py.",
+  "source": "WG assignments based on the JSAE TC 204 work-item list as of August 2026, checked against current ISO/TC 204 projects under development.",
+  "projects": [
+    {
+      "wg": "JWG 1",
+      "project": "5087-3",
+      "limitDate": ""
+    },
+    {
+      "wg": "WG 1",
+      "project": "14812",
+      "limitDate": "2028-10-09"
+    },
+    {
+      "wg": "WG 1",
+      "project": "14813-5",
+      "limitDate": "2028-03-01"
+    },
+    {
+      "wg": "WG 1",
+      "project": "25321-1",
+      "limitDate": "2029-10-05"
+    },
+    {
+      "wg": "WG 1",
+      "project": "25321-2",
+      "limitDate": ""
+    },
+    {
+      "wg": "WG 3",
+      "project": "19297-4",
+      "limitDate": ""
+    },
+    {
+      "wg": "WG 3",
+      "project": "19297-5",
+      "limitDate": ""
+    },
+    {
+      "wg": "WG 5",
+      "project": "12855/Amd 1",
+      "limitDate": "2028-11-09"
+    },
+    {
+      "wg": "WG 5",
+      "project": "19299",
+      "limitDate": "2029-06-24"
+    },
+    {
+      "wg": "WG 5",
+      "project": "25610",
+      "limitDate": ""
+    },
+    {
+      "wg": "WG 5",
+      "project": "37444",
+      "limitDate": "2027-12-03"
+    },
+    {
+      "wg": "WG 7",
+      "project": "15638-1",
+      "limitDate": ""
+    },
+    {
+      "wg": "WG 7",
+      "project": "15638-28",
+      "limitDate": ""
+    },
+    {
+      "wg": "WG 7",
+      "project": "15638-27",
+      "limitDate": "2028-11-11"
+    },
+    {
+      "wg": "WG 8",
+      "project": "21734-2",
+      "limitDate": "2027-08-08"
+    },
+    {
+      "wg": "WG 8",
+      "project": "22260-1",
+      "limitDate": "2027-12-03"
+    },
+    {
+      "wg": "WG 8",
+      "project": "22260-2",
+      "limitDate": "2027-09-20"
+    },
+    {
+      "wg": "WG 8",
+      "project": "22951",
+      "limitDate": "2028-05-09"
+    },
+    {
+      "wg": "WG 8",
+      "project": "24851",
+      "limitDate": "2028-07-28"
+    },
+    {
+      "wg": "WG 8",
+      "project": "24852",
+      "limitDate": "2028-11-09"
+    },
+    {
+      "wg": "WG 8",
+      "project": "25314",
+      "limitDate": ""
+    },
+    {
+      "wg": "WG 8",
+      "project": "25315-1",
+      "limitDate": ""
+    },
+    {
+      "wg": "WG 8",
+      "project": "25315-2",
+      "limitDate": ""
+    },
+    {
+      "wg": "WG 8",
+      "project": "25611",
+      "limitDate": ""
+    },
+    {
+      "wg": "WG 8",
+      "project": "25613",
+      "limitDate": ""
+    },
+    {
+      "wg": "WG 8",
+      "project": "25837",
+      "limitDate": ""
+    },
+    {
+      "wg": "WG 8",
+      "project": "25966",
+      "limitDate": ""
+    },
+    {
+      "wg": "WG 8",
+      "project": "26352-1",
+      "limitDate": ""
+    },
+    {
+      "wg": "WG 8",
+      "project": "26352-2",
+      "limitDate": ""
+    },
+    {
+      "wg": "WG 8",
+      "project": "26352-3",
+      "limitDate": ""
+    },
+    {
+      "wg": "WG 8",
+      "project": "4398",
+      "limitDate": "2028-01-08"
+    },
+    {
+      "wg": "WG 9",
+      "project": "10711",
+      "limitDate": "2027-11-07"
+    },
+    {
+      "wg": "WG 9",
+      "project": "14827-3",
+      "limitDate": "2028-12-25"
+    },
+    {
+      "wg": "WG 9",
+      "project": "14827-4",
+      "limitDate": "2028-05-09"
+    },
+    {
+      "wg": "WG 9",
+      "project": "19468",
+      "limitDate": "2028-05-09"
+    },
+    {
+      "wg": "WG 9",
+      "project": "24853",
+      "limitDate": ""
+    },
+    {
+      "wg": "WG 9",
+      "project": "25971",
+      "limitDate": ""
+    },
+    {
+      "wg": "WG 9",
+      "project": "26048-3",
+      "limitDate": ""
+    },
+    {
+      "wg": "WG 9",
+      "project": "26048-18",
+      "limitDate": ""
+    },
+    {
+      "wg": "WG 9",
+      "project": "26353",
+      "limitDate": ""
+    },
+    {
+      "wg": "WG 10",
+      "project": "14823-1",
+      "limitDate": "2028-12-25"
+    },
+    {
+      "wg": "WG 10",
+      "project": "14823-2",
+      "limitDate": "2028-06-05"
+    },
+    {
+      "wg": "WG 10",
+      "project": "21219-13",
+      "limitDate": "2028-06-05"
+    },
+    {
+      "wg": "WG 10",
+      "project": "21219-27",
+      "limitDate": "2027-11-05"
+    },
+    {
+      "wg": "WG 14",
+      "project": "11270",
+      "limitDate": "2028-04-20"
+    },
+    {
+      "wg": "WG 14",
+      "project": "12768-2",
+      "limitDate": "2029-11-02"
+    },
+    {
+      "wg": "WG 14",
+      "project": "15622",
+      "limitDate": ""
+    },
+    {
+      "wg": "WG 14",
+      "project": "15623",
+      "limitDate": "2029-05-02"
+    },
+    {
+      "wg": "WG 14",
+      "project": "19486",
+      "limitDate": "2028-08-17"
+    },
+    {
+      "wg": "WG 14",
+      "project": "20035/Amd 1",
+      "limitDate": ""
+    },
+    {
+      "wg": "WG 14",
+      "project": "21202",
+      "limitDate": "2028-05-09"
+    },
+    {
+      "wg": "WG 14",
+      "project": "21717",
+      "limitDate": "2028-05-01"
+    },
+    {
+      "wg": "WG 14",
+      "project": "22078",
+      "limitDate": "2028-05-09"
+    },
+    {
+      "wg": "WG 14",
+      "project": "22736",
+      "limitDate": "2029-06-21"
+    },
+    {
+      "wg": "WG 14",
+      "project": "23792-3",
+      "limitDate": "2029-10-26"
+    },
+    {
+      "wg": "WG 14",
+      "project": "23793-2",
+      "limitDate": "2027-08-08"
+    },
+    {
+      "wg": "WG 14",
+      "project": "25972",
+      "limitDate": ""
+    },
+    {
+      "wg": "WG 14",
+      "project": "26354",
+      "limitDate": "2029-06-24"
+    },
+    {
+      "wg": "WG 14",
+      "project": "26355",
+      "limitDate": "2029-06-25"
+    },
+    {
+      "wg": "WG 14",
+      "project": "26361",
+      "limitDate": "2029-01-19"
+    },
+    {
+      "wg": "WG 14",
+      "project": "26684",
+      "limitDate": "2028-12-25"
+    },
+    {
+      "wg": "WG 14",
+      "project": "26896",
+      "limitDate": ""
+    },
+    {
+      "wg": "WG 16",
+      "project": "15628",
+      "limitDate": "2027-12-05"
+    },
+    {
+      "wg": "WG 16",
+      "project": "23708-1",
+      "limitDate": ""
+    },
+    {
+      "wg": "WG 16",
+      "project": "23708-2",
+      "limitDate": ""
+    },
+    {
+      "wg": "WG 16",
+      "project": "23708-3",
+      "limitDate": ""
+    },
+    {
+      "wg": "WG 17",
+      "project": "23708-4",
+      "limitDate": ""
+    },
+    {
+      "wg": "WG 17",
+      "project": "17438-1",
+      "limitDate": "2027-11-07"
+    },
+    {
+      "wg": "WG 17",
+      "project": "17438-4",
+      "limitDate": "2027-11-07"
+    },
+    {
+      "wg": "WG 17",
+      "project": "17438-6",
+      "limitDate": "2028-11-03"
+    },
+    {
+      "wg": "WG 17",
+      "project": "17438-7",
+      "limitDate": "2029-06-17"
+    },
+    {
+      "wg": "WG 17",
+      "project": "17739-2",
+      "limitDate": "2028-04-10"
+    },
+    {
+      "wg": "WG 17",
+      "project": "17739-3",
+      "limitDate": "2027-09-18"
+    },
+    {
+      "wg": "WG 17",
+      "project": "17739-4",
+      "limitDate": "2028-02-19"
+    },
+    {
+      "wg": "WG 17",
+      "project": "17739-5",
+      "limitDate": "2028-02-13"
+    },
+    {
+      "wg": "WG 17",
+      "project": "17739-6",
+      "limitDate": "2028-02-16"
+    },
+    {
+      "wg": "WG 17",
+      "project": "17739-7",
+      "limitDate": ""
+    },
+    {
+      "wg": "WG 17",
+      "project": "17739-8",
+      "limitDate": ""
+    },
+    {
+      "wg": "WG 17",
+      "project": "17739-9",
+      "limitDate": ""
+    },
+    {
+      "wg": "WG 17",
+      "project": "17739-10",
+      "limitDate": ""
+    },
+    {
+      "wg": "WG 17",
+      "project": "17748-4",
+      "limitDate": "2028-03-06"
+    },
+    {
+      "wg": "WG 17",
+      "project": "23795-3",
+      "limitDate": "2028-10-26"
+    },
+    {
+      "wg": "WG 17",
+      "project": "23795-4",
+      "limitDate": ""
+    },
+    {
+      "wg": "WG 17",
+      "project": "25974-1",
+      "limitDate": "2029-01-16"
+    },
+    {
+      "wg": "WG 17",
+      "project": "25974-2",
+      "limitDate": ""
+    },
+    {
+      "wg": "WG 17",
+      "project": "26356-1",
+      "limitDate": ""
+    },
+    {
+      "wg": "WG 17",
+      "project": "26878-1",
+      "limitDate": "2029-01-16"
+    },
+    {
+      "wg": "WG 17",
+      "project": "26878-2",
+      "limitDate": ""
+    },
+    {
+      "wg": "WG 17",
+      "project": "6029-3",
+      "limitDate": ""
+    },
+    {
+      "wg": "WG 18",
+      "project": "19091",
+      "limitDate": ""
+    },
+    {
+      "wg": "WG 18",
+      "project": "19321",
+      "limitDate": ""
+    },
+    {
+      "wg": "WG 18",
+      "project": "24854-2",
+      "limitDate": ""
+    },
+    {
+      "wg": "WG 18",
+      "project": "24854-3",
+      "limitDate": ""
+    },
+    {
+      "wg": "WG 18",
+      "project": "24854-4",
+      "limitDate": ""
+    },
+    {
+      "wg": "WG 19",
+      "project": "24315-4",
+      "limitDate": ""
+    },
+    {
+      "wg": "WG 19",
+      "project": "25614-2",
+      "limitDate": ""
+    },
+    {
+      "wg": "WG 19",
+      "project": "4448-2",
+      "limitDate": ""
+    },
+    {
+      "wg": "WG 19",
+      "project": "4448-3",
+      "limitDate": ""
+    },
+    {
+      "wg": "WG 20",
+      "project": "22577",
+      "limitDate": ""
+    }
+  ]
+}

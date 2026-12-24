@@ -1,0 +1,212 @@
+/* Convenors internal tools */
+
+#convenors-gate {
+  max-width: 28rem;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  border: 1px solid #c5cae9;
+  border-radius: 6px;
+  background: #f5f7fb;
+}
+
+#convenors-gate h2 {
+  margin-top: 0;
+}
+
+.convenors-gate-note {
+  font-size: 0.9rem;
+  color: #455a64;
+}
+
+#convenors-gate-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+#convenors-password {
+  padding: 0.5rem 0.75rem;
+  font-size: 1rem;
+}
+
+.convenors-card {
+  margin: 1.25rem 0;
+  padding: 1rem 1.25rem;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  background: #fafafa;
+}
+
+.convenors-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: 0.75rem 1rem;
+  margin-bottom: 1rem;
+}
+
+.convenors-label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  margin-bottom: 0.75rem;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.convenors-input,
+.convenors-label input,
+.convenors-label textarea,
+.convenors-label select {
+  font-weight: 400;
+  font-size: 0.95rem;
+  padding: 0.45rem 0.6rem;
+  border: 1px solid #b0bec5;
+  border-radius: 4px;
+  width: 100%;
+  box-sizing: border-box;
+  background: #fff;
+}
+
+.convenors-help {
+  color: #546e7a;
+  font-size: 0.9rem;
+}
+
+.convenors-warn {
+  color: #b71c1c;
+  font-weight: 600;
+}
+
+.convenors-ok {
+  color: #1b5e20;
+  font-weight: 600;
+}
+
+.convenors-error {
+  color: #b71c1c;
+  font-weight: 600;
+}
+
+.convenors-preview {
+  white-space: pre-wrap;
+  background: #eceff1;
+  border: 1px solid #cfd8dc;
+  border-radius: 4px;
+  padding: 0.75rem;
+  font-size: 0.85rem;
+  overflow-x: auto;
+}
+
+.convenors-preview--small {
+  margin-top: 0.5rem;
+  font-size: 0.8rem;
+}
+
+.convenors-item-list {
+  padding-left: 1.25rem;
+}
+
+.convenors-item {
+  margin-bottom: 1rem;
+}
+
+.convenors-item-head {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.convenors-item-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0.5rem 0;
+}
+
+.convenors-export-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin: 0.75rem 0;
+}
+
+.convenors-file-input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.convenors-callout {
+  border-left: 4px solid #3949ab;
+  padding: 0.75rem 1rem;
+  background: #e8eaf6;
+  margin: 1rem 0;
+}
+
+.convenors-input--narrow {
+  max-width: 8rem;
+}
+
+.convenors-input[type="number"] {
+  appearance: auto;
+  -moz-appearance: number-input;
+}
+
+.convenors-input[type="number"]::-webkit-inner-spin-button,
+.convenors-input[type="number"]::-webkit-outer-spin-button {
+  opacity: 1;
+  height: 1.6rem;
+}
+
+.convenors-label--inline {
+  max-width: 16rem;
+}
+
+.convenors-input[readonly] {
+  background: #eceff1;
+  color: #37474f;
+}
+
+.convenors-edit-table-wrap {
+  overflow-x: auto;
+}
+
+.convenors-edit-table {
+  width: 100%;
+  min-width: 58rem;
+  border-collapse: collapse;
+  margin: 0.5rem 0 1rem;
+  font-size: 0.85rem;
+}
+
+.convenors-edit-table--meetings {
+  min-width: 28rem;
+}
+
+.convenors-edit-table input[type="date"] {
+  min-width: 10.5rem;
+}
+
+.convenors-edit-table th,
+.convenors-edit-table td {
+  border: 1px solid #cfd8dc;
+  padding: 0.35rem;
+  vertical-align: top;
+}
+
+.convenors-edit-table th {
+  background: #eceff1;
+  text-align: left;
+}
+
+.convenors-edit-table .md-button {
+  padding: 0.2rem 0.5rem;
+  font-size: 0.75rem;
+}
