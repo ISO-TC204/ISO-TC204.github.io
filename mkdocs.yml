@@ -40,7 +40,7 @@ nav:
     - Traveller information (WG 10): wg10/index.md
   - Registries: 
     - Overview: registries.md
-    - RITSI: https://isotc204.org/iso5345
+    - RITSI: https://isotc204.org/ritsi
     - RITSO: https://isotc204.org/ritso
   - Standards: 
     - Overview: standards.md
@@ -121,7 +121,7 @@ plugins:
   - redirects:
       redirect_maps:
         'metr.md': 'https://isotc204.org/iso24315/'
-        'ritsi.md': 'https://isotc204.org/iso5345/'
+        'iso5345.md': 'https://isotc204.org/ritsi/'
         'vocabulary.md': 'https://isotc204.org/iso14812/'
   - git-revision-date-localized:
       type: date
